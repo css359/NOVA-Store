@@ -1,0 +1,4 @@
+# Flutter's built-in analyzer catches compile errors without an extra lint package.
+analyzer:
+  errors:
+    unused_import: warning

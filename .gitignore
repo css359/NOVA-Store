@@ -1,0 +1,9 @@
+# Dependencies, generated output, credentials, and editor state are reproducible.
+node_modules/
+.dart_tool/
+build/
+.env
+*.log
+.idea/
+*.iml
+.flutter-plugins-dependencies

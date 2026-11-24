@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="740" viewBox="0 0 1400 740">
+<rect width="1400" height="740" fill="#ffffff"/>
+<text x="35" y="42" font-family="Arial,sans-serif" font-size="27" fill="#152944">NOVA STORE / ONE-ORIGIN ARCHITECTURE</text>
+<rect x="35" y="110" width="340" height="200" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="49" y="138" font-family="Arial,sans-serif" font-size="20" fill="#152944">Browser / Flutter Web</text>
+<text x="49" y="166" font-family="Arial,sans-serif" font-size="16" fill="#152944">Reusable responsive widgets</text>
+<text x="49" y="188" font-family="Arial,sans-serif" font-size="16" fill="#152944">Local product images + fonts</text>
+<text x="49" y="210" font-family="Arial,sans-serif" font-size="16" fill="#152944">Relative /api requests</text>
+<text x="49" y="232" font-family="Arial,sans-serif" font-size="16" fill="#152944">Safe text rendering</text>
+<rect x="510" y="110" width="350" height="200" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="524" y="138" font-family="Arial,sans-serif" font-size="20" fill="#152944">Express /api</text>
+<text x="524" y="166" font-family="Arial,sans-serif" font-size="16" fill="#152944">Helmet + validation + limits</text>
+<text x="524" y="188" font-family="Arial,sans-serif" font-size="16" fill="#152944">MySQL-backed sessions</text>
+<text x="524" y="210" font-family="Arial,sans-serif" font-size="16" fill="#152944">Synchronizer CSRF tokens</text>
+<text x="524" y="232" font-family="Arial,sans-serif" font-size="16" fill="#152944">Fresh role / ownership checks</text>
+<rect x="1010" y="110" width="350" height="200" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="1024" y="138" font-family="Arial,sans-serif" font-size="20" fill="#152944">MySQL / InnoDB</text>
+<text x="1024" y="166" font-family="Arial,sans-serif" font-size="16" fill="#152944">11 related / operational tables</text>
+<text x="1024" y="188" font-family="Arial,sans-serif" font-size="16" fill="#152944">Prepared statements</text>
+<text x="1024" y="210" font-family="Arial,sans-serif" font-size="16" fill="#152944">DECIMAL monetary snapshots</text>
+<text x="1024" y="232" font-family="Arial,sans-serif" font-size="16" fill="#152944">Atomic stock / coupon locking</text>
+<rect x="510" y="440" width="350" height="200" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="524" y="468" font-family="Arial,sans-serif" font-size="20" fill="#152944">Application operations</text>
+<text x="524" y="496" font-family="Arial,sans-serif" font-size="16" fill="#152944">Catalog / cart / wishlist</text>
+<text x="524" y="518" font-family="Arial,sans-serif" font-size="16" fill="#152944">Checkout + idempotency</text>
+<text x="524" y="540" font-family="Arial,sans-serif" font-size="16" fill="#152944">Order history / admin CRUD</text>
+<text x="524" y="562" font-family="Arial,sans-serif" font-size="16" fill="#152944">Reviews + profile</text>
+<rect x="35" y="440" width="340" height="200" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="49" y="468" font-family="Arial,sans-serif" font-size="20" fill="#152944">Sentiment algorithm</text>
+<text x="49" y="496" font-family="Arial,sans-serif" font-size="16" fill="#152944">Node sentiment / AFINN</text>
+<text x="49" y="518" font-family="Arial,sans-serif" font-size="16" fill="#152944">Review text -&gt; signed score</text>
+<text x="49" y="540" font-family="Arial,sans-serif" font-size="16" fill="#152944">Positive / Neutral / Negative</text>
+<text x="49" y="562" font-family="Arial,sans-serif" font-size="16" fill="#152944">Stored with each review</text>
+<rect x="1010" y="440" width="350" height="200" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="1024" y="468" font-family="Arial,sans-serif" font-size="20" fill="#152944">Recommendations</text>
+<text x="1024" y="496" font-family="Arial,sans-serif" font-size="16" fill="#152944">Shared non-cancelled orders</text>
+<text x="1024" y="518" font-family="Arial,sans-serif" font-size="16" fill="#152944">Count distinct order pairs</text>
+<text x="1024" y="540" font-family="Arial,sans-serif" font-size="16" fill="#152944">Rank by co-occurrence</text>
+<text x="1024" y="562" font-family="Arial,sans-serif" font-size="16" fill="#152944">Same-category cold start</text>
+<polyline points="375,200 510,200" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="385" y="180" font-family="Arial,sans-serif" font-size="15" fill="#166b83">JSON / cookie</text>
+<polyline points="860,200 1010,200" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="878" y="180" font-family="Arial,sans-serif" font-size="15" fill="#166b83">mysql2 pool</text>
+<polyline points="685,310 685,440" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="700" y="370" font-family="Arial,sans-serif" font-size="15" fill="#166b83">validated operations</text>
+<polyline points="510,530 375,530" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="390" y="510" font-family="Arial,sans-serif" font-size="15" fill="#166b83">review text</text>
+<polyline points="860,530 1010,530" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="880" y="510" font-family="Arial,sans-serif" font-size="15" fill="#166b83">product id</text>
+<polyline points="1185,440 1185,310" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="1200" y="370" font-family="Arial,sans-serif" font-size="15" fill="#166b83">historical orders</text>
+<text x="35" y="700" font-family="Arial,sans-serif" font-size="19" fill="#152944">Express also serves frontend/build/web. Refreshing /product/1 returns index.html; API routes remain separate.</text>
+</svg>

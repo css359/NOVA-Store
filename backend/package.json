@@ -1,0 +1,30 @@
+{
+  "name": "nova-store-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "csrf-sync": "^4.0.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-mysql-session": "^3.0.3",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.2",
+    "express-validator": "^7.3.0",
+    "helmet": "^8.1.0",
+    "mysql2": "^3.15.3",
+    "sentiment": "^5.0.2"
+  },
+  "overrides": {
+    "express-mysql-session": {
+      "mysql2": "^3.24.0"
+    }
+  }
+}

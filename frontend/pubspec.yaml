@@ -1,0 +1,22 @@
+name: nova_store
+description: NOVA Store - ITAP 4371 consumer electronics website.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.12.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  http: ^1.6.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/products/
+  fonts:
+    - family: NovaSans
+      fonts:
+        - asset: assets/fonts/roboto-regular.ttf
+        - asset: assets/fonts/roboto-bold.ttf
+          weight: 700

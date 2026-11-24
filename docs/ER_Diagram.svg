@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1020" viewBox="0 0 1500 1020">
+<rect width="1500" height="1020" fill="#ffffff"/>
+<text x="30" y="38" font-family="Arial,sans-serif" font-size="27" fill="#152944">NOVA STORE / RELATIONAL DATA MODEL</text>
+<text x="30" y="70" font-family="Arial,sans-serif" font-size="17" fill="#152944">PK = primary key   FK = foreign key   UQ = unique   1 : N = one-to-many</text>
+<polyline points="330,190 600,190" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="365" y="178" font-family="Arial,sans-serif" font-size="15" fill="#166b83">1 user : N orders</text>
+<polyline points="900,205 1170,205" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="920" y="192" font-family="Arial,sans-serif" font-size="15" fill="#166b83">N orders : 0..1 coupon</text>
+<polyline points="750,305 750,430" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="770" y="360" font-family="Arial,sans-serif" font-size="15" fill="#166b83">1 order : N items</text>
+<polyline points="750,615 750,740" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="770" y="680" font-family="Arial,sans-serif" font-size="15" fill="#166b83">N items : 1 product</text>
+<polyline points="1320,595 1320,680 900,680 900,790" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="1020" y="665" font-family="Arial,sans-serif" font-size="15" fill="#166b83">1 category : N products</text>
+<polyline points="900,830 1170,830" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="930" y="815" font-family="Arial,sans-serif" font-size="15" fill="#166b83">1 product : N images</text>
+<polyline points="180,325 180,430" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="195" y="380" font-family="Arial,sans-serif" font-size="15" fill="#166b83">1 user : N reviews</text>
+<polyline points="330,515 460,515 460,780 600,780" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="360" y="650" font-family="Arial,sans-serif" font-size="15" fill="#166b83">N reviews : 1 product</text>
+<polyline points="30,220 12,220 12,950 30,950" fill="none" stroke="#23819c" stroke-width="2"/>
+<polyline points="12,790 30,790" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="35" y="700" font-family="Arial,sans-serif" font-size="16" fill="#152944">1 user : N cart / wishlist rows</text>
+<polyline points="330,792 600,860" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="360" y="765" font-family="Arial,sans-serif" font-size="15" fill="#166b83">N cart rows : 1 product</text>
+<polyline points="330,940 600,905" fill="none" stroke="#23819c" stroke-width="2"/>
+<text x="350" y="975" font-family="Arial,sans-serif" font-size="15" fill="#166b83">N wishlist rows : 1 product</text>
+<rect x="30" y="120" width="300" height="205" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="44" y="148" font-family="Arial,sans-serif" font-size="20" fill="#152944">users</text>
+<text x="44" y="176" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id</text>
+<text x="44" y="198" font-family="Arial,sans-serif" font-size="16" fill="#152944">UQ email; password_hash</text>
+<text x="44" y="220" font-family="Arial,sans-serif" font-size="16" fill="#152944">name; address; phone</text>
+<text x="44" y="242" font-family="Arial,sans-serif" font-size="16" fill="#152944">role; session_version</text>
+<rect x="600" y="120" width="300" height="185" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="614" y="148" font-family="Arial,sans-serif" font-size="20" fill="#152944">orders</text>
+<text x="614" y="176" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id; FK user_id</text>
+<text x="614" y="198" font-family="Arial,sans-serif" font-size="16" fill="#152944">FK coupon_id (nullable)</text>
+<text x="614" y="220" font-family="Arial,sans-serif" font-size="16" fill="#152944">UQ user_id + request_key</text>
+<text x="614" y="242" font-family="Arial,sans-serif" font-size="16" fill="#152944">subtotal; discount; total</text>
+<text x="614" y="264" font-family="Arial,sans-serif" font-size="16" fill="#152944">address; status; created_at</text>
+<rect x="1170" y="120" width="300" height="185" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="1184" y="148" font-family="Arial,sans-serif" font-size="20" fill="#152944">coupons</text>
+<text x="1184" y="176" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id; UQ code</text>
+<text x="1184" y="198" font-family="Arial,sans-serif" font-size="16" fill="#152944">kind; value; minimum_total</text>
+<text x="1184" y="220" font-family="Arial,sans-serif" font-size="16" fill="#152944">usage_limit; per_user_limit</text>
+<text x="1184" y="242" font-family="Arial,sans-serif" font-size="16" fill="#152944">used_count; active</text>
+<text x="1184" y="264" font-family="Arial,sans-serif" font-size="16" fill="#152944">starts_at; ends_at</text>
+<rect x="600" y="430" width="300" height="185" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="614" y="458" font-family="Arial,sans-serif" font-size="20" fill="#152944">order_items</text>
+<text x="614" y="486" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id; FK order_id</text>
+<text x="614" y="508" font-family="Arial,sans-serif" font-size="16" fill="#152944">FK product_id</text>
+<text x="614" y="530" font-family="Arial,sans-serif" font-size="16" fill="#152944">UQ order_id + product_id</text>
+<text x="614" y="552" font-family="Arial,sans-serif" font-size="16" fill="#152944">product_name snapshot</text>
+<text x="614" y="574" font-family="Arial,sans-serif" font-size="16" fill="#152944">unit_price snapshot; quantity</text>
+<rect x="1170" y="430" width="300" height="165" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="1184" y="458" font-family="Arial,sans-serif" font-size="20" fill="#152944">categories</text>
+<text x="1184" y="486" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id; UQ name</text>
+<text x="1184" y="508" font-family="Arial,sans-serif" font-size="16" fill="#152944">Reusable category record</text>
+<rect x="30" y="430" width="300" height="165" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="44" y="458" font-family="Arial,sans-serif" font-size="20" fill="#152944">reviews</text>
+<text x="44" y="486" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id; FK user_id</text>
+<text x="44" y="508" font-family="Arial,sans-serif" font-size="16" fill="#152944">FK product_id</text>
+<text x="44" y="530" font-family="Arial,sans-serif" font-size="16" fill="#152944">UQ user_id + product_id</text>
+<text x="44" y="552" font-family="Arial,sans-serif" font-size="16" fill="#152944">rating; content; sentiment</text>
+<rect x="600" y="740" width="300" height="205" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="614" y="768" font-family="Arial,sans-serif" font-size="20" fill="#152944">products</text>
+<text x="614" y="796" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id; FK category_id</text>
+<text x="614" y="818" font-family="Arial,sans-serif" font-size="16" fill="#152944">name; description</text>
+<text x="614" y="840" font-family="Arial,sans-serif" font-size="16" fill="#152944">price DECIMAL(10,2)</text>
+<text x="614" y="862" font-family="Arial,sans-serif" font-size="16" fill="#152944">stock; active</text>
+<text x="614" y="884" font-family="Arial,sans-serif" font-size="16" fill="#152944">INDEX category_id + active</text>
+<rect x="1170" y="740" width="300" height="145" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="1184" y="768" font-family="Arial,sans-serif" font-size="20" fill="#152944">product_images</text>
+<text x="1184" y="796" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK id; FK product_id</text>
+<text x="1184" y="818" font-family="Arial,sans-serif" font-size="16" fill="#152944">path; position</text>
+<text x="1184" y="840" font-family="Arial,sans-serif" font-size="16" fill="#152944">INDEX product_id + position</text>
+<rect x="30" y="740" width="300" height="115" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="44" y="768" font-family="Arial,sans-serif" font-size="20" fill="#152944">cart_items</text>
+<text x="44" y="796" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK/FK user_id + product_id</text>
+<text x="44" y="818" font-family="Arial,sans-serif" font-size="16" fill="#152944">quantity</text>
+<rect x="30" y="885" width="300" height="115" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="44" y="913" font-family="Arial,sans-serif" font-size="20" fill="#152944">wishlists</text>
+<text x="44" y="941" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK/FK user_id + product_id</text>
+<rect x="990" y="920" width="480" height="80" rx="12" fill="#edf6fb" stroke="#46607d" stroke-width="2"/>
+<text x="1004" y="948" font-family="Arial,sans-serif" font-size="20" fill="#152944">sessions</text>
+<text x="1004" y="976" font-family="Arial,sans-serif" font-size="16" fill="#152944">PK session_id; expires; data (session adapter)</text>
+</svg>
